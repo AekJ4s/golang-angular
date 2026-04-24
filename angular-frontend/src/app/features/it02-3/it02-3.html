@@ -1,0 +1,20 @@
+<div class="min-vh-100 d-flex align-items-center justify-content-center bg-light">
+  <div class="card shadow text-center" style="width: 100%; max-width: 420px;">
+    <div class="card-body p-5">
+      <h4 class="card-title fw-bold mb-2">IT 02-3</h4>
+      <p class="text-muted mb-4">เข้าสู่ระบบสำเร็จ</p>
+
+      <div class="mb-4">
+        <div class="display-6 mb-2">👤</div>
+        <p class="mb-1 text-muted">ยินดีต้อนรับ</p>
+        <h5 class="fw-bold text-primary">{{ username }}</h5>
+      </div>
+
+      <div class="d-grid">
+        <button class="btn btn-outline-danger" (click)="onLogout()">
+          ออกจากระบบ
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

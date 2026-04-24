@@ -1,0 +1,48 @@
+<div class="min-vh-100 d-flex align-items-center justify-content-center bg-light">
+  <div class="card shadow" style="width: 100%; max-width: 420px;">
+    <div class="card-body p-4">
+      <h4 class="card-title text-center mb-4 fw-bold">IT 02-1</h4>
+      <h6 class="text-center text-muted mb-4">ลงชื่อเข้าใช้งาน</h6>
+
+      @if (errorMessage) {
+        <div class="alert alert-danger py-2">{{ errorMessage }}</div>
+      }
+
+      <form (ngSubmit)="onLogin()" #loginForm="ngForm" novalidate>
+        <div class="mb-3">
+          <label class="form-label">Username</label>
+          <input
+            type="text"
+            class="form-control"
+            name="username"
+            [(ngModel)]="username"
+            placeholder="กรอก Username"
+            required
+          />
+        </div>
+
+        <div class="mb-4">
+          <label class="form-label">Password</label>
+          <input
+            type="password"
+            class="form-control"
+            name="password"
+            [(ngModel)]="password"
+            placeholder="กรอก Password"
+            required
+          />
+        </div>
+
+        <div class="d-grid mb-3">
+          <button type="submit" class="btn btn-primary" [disabled]="isLoading">
+            {{ isLoading ? 'กำลังเข้าสู่ระบบ...' : 'ลงชื่อเข้าใช้งาน' }}
+          </button>
+        </div>
+
+        <div class="d-grid">
+          <a routerLink="/it02-2" class="btn btn-outline-secondary">สมัครสมาชิก</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
